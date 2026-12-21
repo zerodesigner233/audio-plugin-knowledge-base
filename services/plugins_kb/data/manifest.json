@@ -1,0 +1,31 @@
+{
+  "counts": {
+    "effect_rows_available": 468,
+    "license_unknown": 592,
+    "merged_duplicates": 14,
+    "pending": 181,
+    "plugins_total": 633,
+    "quarantined": 19,
+    "quarantined_rows": 17,
+    "rows_in": 664,
+    "stale": 0,
+    "top200": 198,
+    "top200_complete_fields": 198,
+    "top200_completeness": 0.99,
+    "top200_no_url": 2,
+    "verified": 452
+  },
+  "dataset_version": "2026.12.1",
+  "generated_at": "2026-12-20T15:19:52+00:00",
+  "input_hashes": {
+    "plugins_optimized-verified.csv": "330873a96ff13473dafc7b21f37aaf2035527085e1b9535dbe6101840f09ccf2"
+  },
+  "outputs": {
+    "plugins_all.csv": "9d8880d125862938f20938711143d855627c4eae63c391bba11d755cc6b1724d",
+    "plugins_all.json": "2827309d061d715c18c82d9cfbaf4702bdbaa619712177f15727e3c17c74a16f",
+    "plugins_top200.csv": "ca602f49f2693f752a29478680c3dbbbd2c3ff4ad0750e0db250ef61bad63c61",
+    "plugins_top200.json": "f4af78d8933d9183b92f8aa586b3eedbee383dee0a1239897260f7985e294f3e",
+    "quarantine.jsonl": "6b75a927a0d83dc405d082a8c6d0149c3e9644ff95e16aee16b387ffb24c2acd"
+  },
+  "schema_version": "v1"
+}

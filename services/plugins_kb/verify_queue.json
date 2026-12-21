@@ -1,0 +1,1784 @@
+[
+  {
+    "plugin": "194db-audio-auralume-saturator-lite",
+    "name": "Auralume Saturator Lite",
+    "vendor": "194dB Audio",
+    "official_url": "https://194dbaudio.com",
+    "source_page": "https://www.194dbaudio.com/",
+    "checked_at": "2026-12-20T16:33:48Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "194db-audio-distance-simulator",
+    "name": "Distance Simulator",
+    "vendor": "194dB Audio",
+    "official_url": "https://194dbaudio.com",
+    "source_page": "https://www.194dbaudio.com/",
+    "checked_at": "2026-12-20T16:33:48Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "2b-played-music-2b-clipped-3",
+    "name": "2B Clipped 3",
+    "vendor": "2B Played Music",
+    "official_url": "https://2bplayed.com",
+    "source_page": "https://2bplayed.com/",
+    "checked_at": "2026-12-20T16:33:54Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "2b-played-music-2b-delayed-classic",
+    "name": "2B Delayed Classic",
+    "vendor": "2B Played Music",
+    "official_url": "https://2bplayed.com",
+    "source_page": "https://2bplayed.com/",
+    "checked_at": "2026-12-20T16:33:54Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "a1audio-de-a1primedelay",
+    "name": "A1PrimeDelay",
+    "vendor": "A1AUDIO.de",
+    "official_url": "https://a1audio.alexhilton.net",
+    "source_page": "https://a1audiolabs.com/?src=legacy-alexhilton",
+    "checked_at": "2026-12-20T16:33:58Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "acon-digital-limit",
+    "name": "Limit",
+    "vendor": "Acon Digital",
+    "official_url": "https://acondigital.com",
+    "source_page": "https://acondigital.com/",
+    "checked_at": "2026-12-20T16:34:01Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "acon-digital-multiply2",
+    "name": "Multiply2",
+    "vendor": "Acon Digital",
+    "official_url": "https://acondigital.com",
+    "source_page": "https://acondigital.com/",
+    "checked_at": "2026-12-20T16:34:01Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "air-music-technology-air-amp-sim",
+    "name": "AIR Amp Sim",
+    "vendor": "AIR Music Technology",
+    "official_url": "https://airmusictech.com",
+    "source_page": "https://www.airmusictech.com/",
+    "checked_at": "2026-12-20T16:34:03Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "air-music-technology-air-jura-chorus",
+    "name": "AIR Jura Chorus",
+    "vendor": "AIR Music Technology",
+    "official_url": "https://airmusictech.com",
+    "source_page": "https://www.airmusictech.com/",
+    "checked_at": "2026-12-20T16:34:03Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "air-music-technology-air-stutter",
+    "name": "AIR Stutter",
+    "vendor": "AIR Music Technology",
+    "official_url": "https://airmusictech.com",
+    "source_page": "https://www.airmusictech.com/",
+    "checked_at": "2026-12-20T16:34:03Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "air-music-technology-air-tape-double-track",
+    "name": "AIR Tape Double Track",
+    "vendor": "AIR Music Technology",
+    "official_url": "https://airmusictech.com",
+    "source_page": "https://www.airmusictech.com/",
+    "checked_at": "2026-12-20T16:34:03Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "air-music-technology-air-transient",
+    "name": "AIR Transient",
+    "vendor": "AIR Music Technology",
+    "official_url": "https://airmusictech.com",
+    "source_page": "https://www.airmusictech.com/",
+    "checked_at": "2026-12-20T16:34:03Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "amplimood-gazer-fx",
+    "name": "Gazer FX",
+    "vendor": "Amplimood",
+    "official_url": "https://amplimood.io",
+    "source_page": "https://amplimood.io/",
+    "checked_at": "2026-12-20T16:34:09Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "angelicvibes-blxck-magic",
+    "name": "Blxck Magic",
+    "vendor": "AngelicVibes",
+    "official_url": "https://angelicvibes.com",
+    "source_page": "https://angelicvibes.com",
+    "checked_at": "2026-12-20T16:34:14Z",
+    "confidence": "fetch_failed"
+  },
+  {
+    "plugin": "anwida-soft-as-stereoidlight",
+    "name": "AS_StereoidLight",
+    "vendor": "ANWIDA Soft",
+    "official_url": "https://anwida.com",
+    "source_page": "https://www.anwida.com/",
+    "checked_at": "2026-12-20T16:34:16Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "artists-in-dsp-amorph-fx",
+    "name": "Amorph_FX",
+    "vendor": "Artists_In_DSP",
+    "official_url": "https://artistsindsp.com",
+    "source_page": "https://artistsindsp.com/",
+    "checked_at": "2026-12-20T16:34:22Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "artists-in-dsp-fb-killagorilla",
+    "name": "FB-KillaGorilla",
+    "vendor": "Artists_In_DSP",
+    "official_url": "https://artistsindsp.gumroad.com",
+    "source_page": "https://artistsindsp.gumroad.com/",
+    "checked_at": "2026-12-20T16:34:25Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "atlasdsp-atlasdsp-di-ken",
+    "name": "AtlasDSP DI Ken",
+    "vendor": "AtlasDSP",
+    "official_url": "https://atlasdsp.hu",
+    "source_page": "https://atlasdsp.hu/",
+    "checked_at": "2026-12-20T16:34:27Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "auburn-sounds-auburn-sounds-graillon-3",
+    "name": "Auburn Sounds Graillon 3",
+    "vendor": "Auburn Sounds",
+    "official_url": "https://auburnsounds.com",
+    "source_page": "https://www.auburnsounds.com/",
+    "checked_at": "2026-12-20T16:34:30Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "auburn-sounds-auburn-sounds-graillon-3-64",
+    "name": "Auburn Sounds Graillon 3-64",
+    "vendor": "Auburn Sounds",
+    "official_url": "https://auburnsounds.com",
+    "source_page": "https://www.auburnsounds.com/",
+    "checked_at": "2026-12-20T16:34:30Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "auburn-sounds-auburn-sounds-inner-pitch-2",
+    "name": "Auburn Sounds Inner Pitch 2",
+    "vendor": "Auburn Sounds",
+    "official_url": "https://auburnsounds.com",
+    "source_page": "https://www.auburnsounds.com/",
+    "checked_at": "2026-12-20T16:34:30Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "auburn-sounds-auburn-sounds-panagement-2-64",
+    "name": "Auburn Sounds Panagement 2-64",
+    "vendor": "Auburn Sounds",
+    "official_url": "https://auburnsounds.com",
+    "source_page": "https://www.auburnsounds.com/",
+    "checked_at": "2026-12-20T16:34:30Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "audio-blast-breadslicer",
+    "name": "BreadSlicer",
+    "vendor": "Audio Blast",
+    "official_url": "https://audioblast.me",
+    "source_page": "https://www.audioblast.me/",
+    "checked_at": "2026-12-20T16:34:33Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "audiothing-blindfoldeq",
+    "name": "BlindfoldEQ",
+    "vendor": "AudioThing",
+    "official_url": "https://audiothing.net",
+    "source_page": "https://www.audiothing.net/",
+    "checked_at": "2026-12-20T16:34:48Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "audiothing-filterjam-x64",
+    "name": "Filterjam_x64",
+    "vendor": "AudioThing",
+    "official_url": "https://audiothing.net",
+    "source_page": "https://www.audiothing.net/",
+    "checked_at": "2026-12-20T16:34:48Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "audiothing-filterjam-x86",
+    "name": "Filterjam_x86",
+    "vendor": "AudioThing",
+    "official_url": "https://audiothing.net",
+    "source_page": "https://www.audiothing.net/",
+    "checked_at": "2026-12-20T16:34:48Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "audiothing-moonecho",
+    "name": "MoonEcho",
+    "vendor": "AudioThing",
+    "official_url": "https://audiothing.net",
+    "source_page": "https://www.audiothing.net/",
+    "checked_at": "2026-12-20T16:34:48Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "audiotoolshed-audiotoolshed-airxciter",
+    "name": "Audiotoolshed - AirXciter",
+    "vendor": "Audiotoolshed",
+    "official_url": "https://audiotoolshed.com",
+    "source_page": "https://www.audiotoolshed.com/",
+    "checked_at": "2026-12-20T16:34:52Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "baby-audio-beat-slammer",
+    "name": "Beat Slammer",
+    "vendor": "BABY Audio",
+    "official_url": "https://babyaud.io",
+    "source_page": "https://babyaud.io/",
+    "checked_at": "2026-12-20T16:34:57Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "baby-audio-magic-dice",
+    "name": "Magic Dice",
+    "vendor": "BABY Audio",
+    "official_url": "https://babyaud.io",
+    "source_page": "https://babyaud.io/",
+    "checked_at": "2026-12-20T16:34:57Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "baby-audio-magic-switch",
+    "name": "Magic Switch",
+    "vendor": "BABY Audio",
+    "official_url": "https://babyaud.io",
+    "source_page": "https://babyaud.io/",
+    "checked_at": "2026-12-20T16:34:57Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "bertom-bertom-eqcurveanalyzer2",
+    "name": "Bertom_EQCurveAnalyzer2",
+    "vendor": "Bertom",
+    "official_url": "https://bertomaudio.com",
+    "source_page": "https://bertomaudio.com/",
+    "checked_at": "2026-12-20T16:34:58Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "blepfx-crunchrr",
+    "name": "crunchrr",
+    "vendor": "blepfx",
+    "official_url": "https://fx.amee.ee",
+    "source_page": "https://fx.amee.ee/",
+    "checked_at": "2026-12-20T16:36:46Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "blepfx-destruqtor",
+    "name": "destruqtor",
+    "vendor": "blepfx",
+    "official_url": "https://fx.amee.ee",
+    "source_page": "https://fx.amee.ee/",
+    "checked_at": "2026-12-20T16:36:46Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "blepfx-filtrr",
+    "name": "filtrr",
+    "vendor": "blepfx",
+    "official_url": "https://fx.amee.ee",
+    "source_page": "https://fx.amee.ee/",
+    "checked_at": "2026-12-20T16:36:46Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "boz-digital-labs-bark-of-dog-3",
+    "name": "Bark of Dog 3",
+    "vendor": "Boz Digital Labs",
+    "official_url": "https://bozdigitallabs.com",
+    "source_page": "https://www.bozdigitallabs.com/",
+    "checked_at": "2026-12-20T16:35:01Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "caelum-audio-dynabunny",
+    "name": "DynaBunny",
+    "vendor": "Caelum Audio",
+    "official_url": "https://caelumaudio.com",
+    "source_page": "https://caelumaudio.com/",
+    "checked_at": "2026-12-20T16:35:06Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "caelum-audio-flux-mini-2",
+    "name": "Flux Mini 2",
+    "vendor": "Caelum Audio",
+    "official_url": "https://caelumaudio.com",
+    "source_page": "https://caelumaudio.com/",
+    "checked_at": "2026-12-20T16:35:06Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "canvas-audio-canvas-audio-8k",
+    "name": "Canvas Audio - 8K",
+    "vendor": "Canvas Audio",
+    "official_url": "https://audioloom.com",
+    "source_page": "https://www.audioloom.com/",
+    "checked_at": "2026-12-20T16:34:42Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "canvas-audio-canvas-audio-double-dare",
+    "name": "Canvas Audio - Double Dare",
+    "vendor": "Canvas Audio",
+    "official_url": "https://canvasaudio.net",
+    "source_page": "https://www.canvasaudio.net/",
+    "checked_at": "2026-12-20T16:35:08Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "canvas-audio-canvas-audio-honeycomb-bass-od",
+    "name": "Canvas Audio - Honeycomb Bass OD",
+    "vendor": "Canvas Audio",
+    "official_url": "https://audioloom.com",
+    "source_page": "https://www.audioloom.com/",
+    "checked_at": "2026-12-20T16:34:42Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "carve-audio-carve-audio-busboy",
+    "name": "Carve Audio - Busboy",
+    "vendor": "Carve Audio",
+    "official_url": "https://carveaudio.com",
+    "source_page": "https://carveaudio.com/",
+    "checked_at": "2026-12-20T16:35:11Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "cloph-grungr",
+    "name": "Grungr",
+    "vendor": "cloph",
+    "official_url": "https://cloph.gumroad.com",
+    "source_page": "https://cloph.gumroad.com/",
+    "checked_at": "2026-12-20T16:35:15Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "cloudy-samples-filtre",
+    "name": "Filtre",
+    "vendor": "Cloudy Samples",
+    "official_url": "https://cloudysamples.com",
+    "source_page": "https://cloudysamples.com/",
+    "checked_at": "2026-12-20T16:35:19Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "cr8ive-audio-cr8ive-audio-the-util",
+    "name": "Cr8ive Audio - The Util",
+    "vendor": "Cr8ive Audio",
+    "official_url": "https://audioloom.com",
+    "source_page": "https://www.audioloom.com/",
+    "checked_at": "2026-12-20T16:34:42Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "crql-anina",
+    "name": "ANINA",
+    "vendor": "CRQL",
+    "official_url": "https://crql.works",
+    "source_page": "https://crql.works/",
+    "checked_at": "2026-12-20T16:35:30Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "crush-audio-crush-fx",
+    "name": "Crush Fx",
+    "vendor": "Crush Audio",
+    "official_url": "https://crushaudio.com",
+    "source_page": "https://crushaudio.com/",
+    "checked_at": "2026-12-20T16:35:33Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "cymatics-cymatics-corrosion",
+    "name": "Cymatics Corrosion",
+    "vendor": "Cymatics",
+    "official_url": "https://cymatics.fm",
+    "source_page": "https://cymatics.fm/",
+    "checked_at": "2026-12-20T16:35:36Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "cymatics-cymatics-dark-sky",
+    "name": "Cymatics Dark Sky",
+    "vendor": "Cymatics",
+    "official_url": "https://cymatics.fm",
+    "source_page": "https://cymatics.fm/",
+    "checked_at": "2026-12-20T16:35:36Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "cymatics-cymatics-deja-vu",
+    "name": "Cymatics Deja Vu",
+    "vendor": "Cymatics",
+    "official_url": "https://cymatics.fm",
+    "source_page": "https://cymatics.fm/",
+    "checked_at": "2026-12-20T16:35:36Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "cymatics-cymatics-diablo-lite",
+    "name": "Cymatics Diablo Lite",
+    "vendor": "Cymatics",
+    "official_url": "https://cymatics.fm",
+    "source_page": "https://cymatics.fm/",
+    "checked_at": "2026-12-20T16:35:36Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "cymatics-cymatics-entity",
+    "name": "Cymatics Entity",
+    "vendor": "Cymatics",
+    "official_url": "https://cymatics.fm",
+    "source_page": "https://cymatics.fm/",
+    "checked_at": "2026-12-20T16:35:36Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "cymatics-cymatics-illusion",
+    "name": "Cymatics Illusion",
+    "vendor": "Cymatics",
+    "official_url": "https://cymatics.fm",
+    "source_page": "https://cymatics.fm/",
+    "checked_at": "2026-12-20T16:35:36Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "cymatics-cymatics-memory",
+    "name": "Cymatics Memory",
+    "vendor": "Cymatics",
+    "official_url": "https://cymatics.fm",
+    "source_page": "https://cymatics.fm/",
+    "checked_at": "2026-12-20T16:35:36Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "cymatics-cymatics-midi-shredder",
+    "name": "Cymatics MIDI Shredder",
+    "vendor": "Cymatics",
+    "official_url": "https://cymatics.fm",
+    "source_page": "https://cymatics.fm/",
+    "checked_at": "2026-12-20T16:35:36Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "cymatics-cymatics-origin",
+    "name": "Cymatics Origin",
+    "vendor": "Cymatics",
+    "official_url": "https://cymatics.fm",
+    "source_page": "https://cymatics.fm/",
+    "checked_at": "2026-12-20T16:35:36Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "cymatics-cymatics-pluto",
+    "name": "Cymatics Pluto",
+    "vendor": "Cymatics",
+    "official_url": "https://cymatics.fm",
+    "source_page": "https://cymatics.fm/",
+    "checked_at": "2026-12-20T16:35:36Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "cymatics-cymatics-radar",
+    "name": "Cymatics Radar",
+    "vendor": "Cymatics",
+    "official_url": "https://cymatics.fm",
+    "source_page": "https://cymatics.fm/",
+    "checked_at": "2026-12-20T16:35:36Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "cymatics-cymatics-voxity",
+    "name": "Cymatics Voxity",
+    "vendor": "Cymatics",
+    "official_url": "https://cymatics.fm",
+    "source_page": "https://cymatics.fm/",
+    "checked_at": "2026-12-20T16:35:36Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "darkstarz-technologies-dustbox",
+    "name": "DustBox",
+    "vendor": "Darkstarz Technologies",
+    "official_url": "https://darkstarztechnologies.com",
+    "source_page": "https://darkstarztechnologies.com/",
+    "checked_at": "2026-12-20T16:35:39Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "dawjunkie-convolute",
+    "name": "Convolute",
+    "vendor": "DAWJunkie",
+    "official_url": "https://dawjunkie.com",
+    "source_page": "https://dawjunkie.com/",
+    "checked_at": "2026-12-20T16:35:44Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "dawjunkie-craze",
+    "name": "Craze",
+    "vendor": "DAWJunkie",
+    "official_url": "https://dawjunkie.com",
+    "source_page": "https://dawjunkie.com/",
+    "checked_at": "2026-12-20T16:35:44Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "dawjunkie-knobs",
+    "name": "Knobs",
+    "vendor": "DAWJunkie",
+    "official_url": "https://dawjunkie.com",
+    "source_page": "https://dawjunkie.com/",
+    "checked_at": "2026-12-20T16:35:44Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "dawjunkie-lil-miss-doubler",
+    "name": "Lil Miss Doubler",
+    "vendor": "DAWJunkie",
+    "official_url": "https://dawjunkie.com",
+    "source_page": "https://dawjunkie.com/",
+    "checked_at": "2026-12-20T16:35:44Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "dbdone-dbdone",
+    "name": "dbdone",
+    "vendor": "dBdone",
+    "official_url": "https://dbdone.com",
+    "source_page": "https://dbdone.com/",
+    "checked_at": "2026-12-20T16:35:47Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "dbdone-feuer",
+    "name": "Feuer",
+    "vendor": "dBdone",
+    "official_url": "https://dbdone.com",
+    "source_page": "https://dbdone.com/",
+    "checked_at": "2026-12-20T16:35:47Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "deadloop-moonverb",
+    "name": "MoonVerb",
+    "vendor": "DeadLoop",
+    "official_url": "https://deadloop.fr",
+    "source_page": "https://deadloop.fr/",
+    "checked_at": "2026-12-20T16:35:51Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "decomposer-dert",
+    "name": "Dert",
+    "vendor": "Decomposer",
+    "official_url": "https://decomposer.de",
+    "source_page": "https://decomposer.de/",
+    "checked_at": "2026-12-20T16:35:54Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "dsptone-dsptone-exodelay",
+    "name": "DSPTone - ExoDelay",
+    "vendor": "DSPTone",
+    "official_url": "https://dsptone.com",
+    "source_page": "https://dsptone.com/",
+    "checked_at": "2026-12-20T16:35:59Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "dsptone-dsptone-restrukt",
+    "name": "DSPTone - RESTRUKT",
+    "vendor": "DSPTone",
+    "official_url": "https://dsptone.com",
+    "source_page": "https://dsptone.com/",
+    "checked_at": "2026-12-20T16:35:59Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "dusk-audio-duskverb",
+    "name": "DuskVerb",
+    "vendor": "Dusk Audio",
+    "official_url": "https://duskaudio.com",
+    "source_page": "https://duskaudio.com/",
+    "checked_at": "2026-12-20T16:36:02Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "epica-audio-hi-fi-by-epica-audio",
+    "name": "Hi-Fi by Epica Audio",
+    "vendor": "Epica Audio",
+    "official_url": "https://epicaaudio.com",
+    "source_page": "https://www.epicaaudio.com/",
+    "checked_at": "2026-12-20T16:36:09Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "epica-audio-lo-fi-by-epica-audio",
+    "name": "Lo-Fi by Epica Audio",
+    "vendor": "Epica Audio",
+    "official_url": "https://epicaaudio.com",
+    "source_page": "https://www.epicaaudio.com/",
+    "checked_at": "2026-12-20T16:36:09Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "epica-audio-master-tape",
+    "name": "Master Tape",
+    "vendor": "Epica Audio",
+    "official_url": "https://epicaaudio.com",
+    "source_page": "https://www.epicaaudio.com/",
+    "checked_at": "2026-12-20T16:36:09Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "eventide-crushstation",
+    "name": "CrushStation",
+    "vendor": "Eventide",
+    "official_url": "https://eventideaudio.com",
+    "source_page": "https://www.eventideaudio.com/",
+    "checked_at": "2026-12-20T16:36:12Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "excite-audio-lifeline-console",
+    "name": "Lifeline Console",
+    "vendor": "Excite Audio",
+    "official_url": "https://excite-audio.com",
+    "source_page": "https://www.excite-audio.com/",
+    "checked_at": "2026-12-20T16:36:21Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "excite-audio-lifeline-expanse",
+    "name": "Lifeline Expanse",
+    "vendor": "Excite Audio",
+    "official_url": "https://excite-audio.com",
+    "source_page": "https://www.excite-audio.com/",
+    "checked_at": "2026-12-20T16:36:21Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "excite-audio-motion-dimension",
+    "name": "Motion Dimension",
+    "vendor": "Excite Audio",
+    "official_url": "https://excite-audio.com",
+    "source_page": "https://www.excite-audio.com/",
+    "checked_at": "2026-12-20T16:36:21Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "excite-audio-motion-fractal",
+    "name": "Motion Fractal",
+    "vendor": "Excite Audio",
+    "official_url": "https://excite-audio.com",
+    "source_page": "https://www.excite-audio.com/",
+    "checked_at": "2026-12-20T16:36:21Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "exo-audio-color",
+    "name": "COLOR",
+    "vendor": "Exo Audio",
+    "official_url": "https://exoaudio.com",
+    "source_page": "https://exoaudio.com/",
+    "checked_at": "2026-12-20T16:36:27Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "feddsp-elegante",
+    "name": "ELEGANTE",
+    "vendor": "fedDSP",
+    "official_url": "https://feddsp.com",
+    "source_page": "https://feddsp.com/",
+    "checked_at": "2026-12-20T16:36:30Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "feddsp-morso",
+    "name": "MORSO",
+    "vendor": "fedDSP",
+    "official_url": "https://feddsp.com",
+    "source_page": "https://feddsp.com/",
+    "checked_at": "2026-12-20T16:36:30Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "fine-classics-plugins-fine-classics-saturator",
+    "name": "Fine Classics Saturator",
+    "vendor": "Fine Classics Plugins",
+    "official_url": "https://fineclassicsplugins.com",
+    "source_page": "https://fineclassicsplugins.com/",
+    "checked_at": "2026-12-20T16:36:32Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "firesonic-firemaximizer",
+    "name": "FireMaximizer",
+    "vendor": "FireSonic",
+    "official_url": "https://unitedplugins.com",
+    "source_page": "https://unitedplugins.com/",
+    "checked_at": "2026-12-20T16:40:03Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "frctl-dlay-lite",
+    "name": "DLAY Lite",
+    "vendor": "FRCTL",
+    "official_url": "https://frctlaudio.com",
+    "source_page": "https://frctlaudio.com/",
+    "checked_at": "2026-12-20T16:36:37Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "frctl-grn-lite",
+    "name": "GRN Lite",
+    "vendor": "FRCTL",
+    "official_url": "https://frctlaudio.com",
+    "source_page": "https://frctlaudio.com/",
+    "checked_at": "2026-12-20T16:36:37Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "freakshow-industries-dreameater",
+    "name": "DreamEater",
+    "vendor": "Freakshow Industries",
+    "official_url": "https://freakshowindustries.com",
+    "source_page": "https://freakshowindustries.com/",
+    "checked_at": "2026-12-20T16:36:40Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "freakshow-industries-mouthofsorrow",
+    "name": "MouthOfSorrow",
+    "vendor": "Freakshow Industries",
+    "official_url": "https://freakshowindustries.com",
+    "source_page": "https://freakshowindustries.com/",
+    "checked_at": "2026-12-20T16:36:40Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "fx-mechanics-mango",
+    "name": "Mango",
+    "vendor": "FX-Mechanics",
+    "official_url": "https://fx-mechanics.com",
+    "source_page": "https://fx-mechanics.com/",
+    "checked_at": "2026-12-20T16:36:43Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "gooey-freq",
+    "name": "Freq",
+    "vendor": "Gooey",
+    "official_url": "https://gooeyaudio.com",
+    "source_page": "https://gooeyaudio.com/",
+    "checked_at": "2026-12-20T16:36:50Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "hakuna-hakunizer",
+    "name": "HAKUNIZER",
+    "vendor": "HAKUNA",
+    "official_url": "https://hakunaaudio.com",
+    "source_page": "https://hakunaaudio.com/",
+    "checked_at": "2026-12-20T16:36:56Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "hell-yes-loop-lab-burningstones",
+    "name": "BurningStones",
+    "vendor": "Hell Yes Loop Lab",
+    "official_url": "https://hellyeslooplab.com",
+    "source_page": "https://www.hellyeslooplab.com/",
+    "checked_at": "2026-12-20T16:36:59Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "hell-yes-loop-lab-hyll-pressure",
+    "name": "HYLL Pressure",
+    "vendor": "Hell Yes Loop Lab",
+    "official_url": "https://hellyeslooplab.com",
+    "source_page": "https://www.hellyeslooplab.com/",
+    "checked_at": "2026-12-20T16:36:59Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "hivetune-ens-86",
+    "name": "ENS-86",
+    "vendor": "Hivetune",
+    "official_url": "https://hivetune.com",
+    "source_page": "https://hivetune.com/",
+    "checked_at": "2026-12-20T16:37:05Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "hornet-hornet3xover",
+    "name": "HoRNet3XOver",
+    "vendor": "HoRNet",
+    "official_url": "https://hornetplugins.com",
+    "source_page": "https://www.hornetplugins.com/",
+    "checked_at": "2026-12-20T16:37:07Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "hornet-hornet3xover-x64",
+    "name": "HoRNet3XOver_x64",
+    "vendor": "HoRNet",
+    "official_url": "https://hornetplugins.com",
+    "source_page": "https://www.hornetplugins.com/",
+    "checked_at": "2026-12-20T16:37:07Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "hornet-hornetlumetermk2",
+    "name": "HoRNetLUMeterMK2",
+    "vendor": "HoRNet",
+    "official_url": "https://hornetplugins.com",
+    "source_page": "https://www.hornetplugins.com/",
+    "checked_at": "2026-12-20T16:37:07Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "hornet-hornetlumetermk2-x64",
+    "name": "HoRNetLUMeterMK2_x64",
+    "vendor": "HoRNet",
+    "official_url": "https://hornetplugins.com",
+    "source_page": "https://www.hornetplugins.com/",
+    "checked_at": "2026-12-20T16:37:07Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "hornet-hornetmixcomp",
+    "name": "HoRNetMixComp",
+    "vendor": "HoRNet",
+    "official_url": "https://hornetplugins.com",
+    "source_page": "https://www.hornetplugins.com/",
+    "checked_at": "2026-12-20T16:37:07Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "hornet-hornetmolla-x64",
+    "name": "HoRNetMolla_x64",
+    "vendor": "HoRNet",
+    "official_url": "https://hornetplugins.com",
+    "source_page": "https://www.hornetplugins.com/",
+    "checked_at": "2026-12-20T16:37:07Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "hornet-hornettapelite-x64",
+    "name": "HoRNetTapeLite_x64",
+    "vendor": "HoRNet",
+    "official_url": "https://hornetplugins.com",
+    "source_page": "https://www.hornetplugins.com/",
+    "checked_at": "2026-12-20T16:37:07Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "ik-multimedia-amplitube-5",
+    "name": "AmpliTube 5",
+    "vendor": "IK Multimedia",
+    "official_url": "https://ikmultimedia.com",
+    "source_page": "https://ikmultimedia.com/",
+    "checked_at": "2026-12-20T16:37:13Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "inear-display-danaides",
+    "name": "Danaides",
+    "vendor": "Inear_Display",
+    "official_url": "https://ineardisplay.com",
+    "source_page": "https://ineardisplay.com/",
+    "checked_at": "2026-12-20T16:37:16Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "initial-audio-clipper-2",
+    "name": "Clipper 2",
+    "vendor": "Initial Audio",
+    "official_url": "https://initialaudio.com",
+    "source_page": "https://initialaudio.com/",
+    "checked_at": "2026-12-20T16:37:18Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "izotope-insight-2",
+    "name": "Insight 2",
+    "vendor": "iZotope",
+    "official_url": "https://izotope.com",
+    "source_page": "https://izotope.com/",
+    "checked_at": "2026-12-20T16:37:20Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "izotope-izinsight2",
+    "name": "iZInsight2",
+    "vendor": "iZotope",
+    "official_url": "https://izotope.com",
+    "source_page": "https://izotope.com/",
+    "checked_at": "2026-12-20T16:37:20Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "izotope-izotope-izneutron5elements",
+    "name": "iZNeutron5Elements",
+    "vendor": "iZotope (厂商待确认→iZotope)",
+    "official_url": "https://izotope.com",
+    "source_page": "https://izotope.com/",
+    "checked_at": "2026-12-20T16:37:20Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "izotope-izotope-izvocaldoubler",
+    "name": "iZVocalDoubler",
+    "vendor": "iZotope（原批次厂商“厂商待确认”，经官网核实为 iZotope）",
+    "official_url": "https://izotope.com",
+    "source_page": "https://izotope.com/",
+    "checked_at": "2026-12-20T16:37:20Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "izotope-izotope-ozone-11-elements-izozone11elements",
+    "name": "iZOzone11Elements",
+    "vendor": "iZotope（批次原写“厂商待确认”，据产品名推断为 iZotope Ozone 11 Elements）",
+    "official_url": "https://izotope.com",
+    "source_page": "https://izotope.com/",
+    "checked_at": "2026-12-20T16:37:20Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "izotope-izotope-relay-izrelay-izrelay",
+    "name": "iZRelay",
+    "vendor": "iZotope（批次原列“厂商待确认”；实为 iZotope Relay，iZRelay 是它的插件/组件名）",
+    "official_url": "https://izotope.com",
+    "source_page": "https://izotope.com/",
+    "checked_at": "2026-12-20T16:37:20Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "izotope-izozoneimager2",
+    "name": "iZOzoneImager2",
+    "vendor": "iZotope",
+    "official_url": "https://izotope.com",
+    "source_page": "https://izotope.com/",
+    "checked_at": "2026-12-20T16:37:20Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "izotope-iztonalbalancecontrol2",
+    "name": "iZTonalBalanceControl2",
+    "vendor": "iZotope",
+    "official_url": "https://izotope.com",
+    "source_page": "https://izotope.com/",
+    "checked_at": "2026-12-20T16:37:20Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "izotope-izvea",
+    "name": "iZVEA",
+    "vendor": "iZotope",
+    "official_url": "https://izotope.com",
+    "source_page": "https://izotope.com/",
+    "checked_at": "2026-12-20T16:37:20Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "izotope-izvinyl",
+    "name": "iZVinyl",
+    "vendor": "iZotope",
+    "official_url": "https://izotope.com",
+    "source_page": "https://izotope.com/",
+    "checked_at": "2026-12-20T16:37:20Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "joeunsoo-jetransientpepper",
+    "name": "JETransientPepper",
+    "vendor": "JoEunsoo",
+    "official_url": "https://joeunsoo.com",
+    "source_page": "https://joeunsoo.com/",
+    "checked_at": "2026-12-20T16:37:22Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "joey-sturgis-tones-jst-extra-spice",
+    "name": "JST Extra Spice",
+    "vendor": "Joey Sturgis Tones",
+    "official_url": "https://joeysturgistones.com",
+    "source_page": "https://joeysturgistones.com/",
+    "checked_at": "2026-12-20T16:37:24Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "justin-sheriff-de-space",
+    "name": "De-Space",
+    "vendor": "Justin Sheriff",
+    "official_url": "https://plugins.justinsheriff.com",
+    "source_page": "https://plugins.justinsheriff.com/",
+    "checked_at": "2026-12-20T16:38:37Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "jval-audio-jval-audio-stereoize",
+    "name": "JVAL Audio - Stereoize",
+    "vendor": "JVAL Audio",
+    "official_url": "https://audioloom.com",
+    "source_page": "https://www.audioloom.com/",
+    "checked_at": "2026-12-20T16:34:42Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "karanyi-sounds-breeze-black-edition",
+    "name": "Breeze Black Edition",
+    "vendor": "Karanyi Sounds",
+    "official_url": "https://karanyisounds.com",
+    "source_page": "https://karanyisounds.com/",
+    "checked_at": "2026-12-20T16:37:26Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "karanyi-sounds-matra",
+    "name": "Matra",
+    "vendor": "Karanyi Sounds",
+    "official_url": "https://karanyisounds.com",
+    "source_page": "https://karanyisounds.com/",
+    "checked_at": "2026-12-20T16:37:26Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "kobito-grabtracks",
+    "name": "GrabTracks",
+    "vendor": "Kobito",
+    "official_url": "https://kobito.gumroad.com",
+    "source_page": "https://kobito.gumroad.com/",
+    "checked_at": "2026-12-20T16:37:31Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "landr-landr-fx-bass",
+    "name": "LANDR FX Bass",
+    "vendor": "LANDR",
+    "official_url": "https://landr.com",
+    "source_page": "https://www.landr.com/",
+    "checked_at": "2026-12-20T16:37:34Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "landr-landr-fx-beats",
+    "name": "LANDR FX Beats",
+    "vendor": "LANDR",
+    "official_url": "https://landr.com",
+    "source_page": "https://www.landr.com/",
+    "checked_at": "2026-12-20T16:37:34Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "landr-landr-fx-electric",
+    "name": "LANDR FX Electric",
+    "vendor": "LANDR",
+    "official_url": "https://landr.com",
+    "source_page": "https://www.landr.com/",
+    "checked_at": "2026-12-20T16:37:34Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "landr-landr-fx-voice",
+    "name": "LANDR FX Voice",
+    "vendor": "LANDR",
+    "official_url": "https://landr.com",
+    "source_page": "https://www.landr.com/",
+    "checked_at": "2026-12-20T16:37:34Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "lese-codec",
+    "name": "codec",
+    "vendor": "Lese",
+    "official_url": "https://lese.io",
+    "source_page": "https://lese.io/",
+    "checked_at": "2026-12-20T16:37:39Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "leson-by-music-unit-deepstereo-reverb-lite",
+    "name": "DeepStereo Reverb Lite",
+    "vendor": "LESON by Music Unit",
+    "official_url": "https://store.musicunit.fr",
+    "source_page": "https://store.musicunit.fr/en/",
+    "checked_at": "2026-12-20T16:39:28Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "limbus-audio-limbus-wizard",
+    "name": "Limbus Wizard",
+    "vendor": "Limbus Audio",
+    "official_url": "https://limbusaudio.com",
+    "source_page": "https://limbusaudio.com/",
+    "checked_at": "2026-12-20T16:37:43Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "lunacy-audio-beam-filter",
+    "name": "BEAM Filter",
+    "vendor": "Lunacy Audio",
+    "official_url": "https://lunacy.audio",
+    "source_page": "https://lunacy.audio/",
+    "checked_at": "2026-12-20T16:37:48Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "lunacy-audio-beam-haze",
+    "name": "BEAM Haze",
+    "vendor": "Lunacy Audio",
+    "official_url": "https://lunacy.audio",
+    "source_page": "https://lunacy.audio/",
+    "checked_at": "2026-12-20T16:37:48Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "luxora-audio-international-lux-sub-bass",
+    "name": "LUX Sub-Bass",
+    "vendor": "Luxora Audio International",
+    "official_url": "https://luxora-audio.com",
+    "source_page": "https://www.luxora-audio.com/",
+    "checked_at": "2026-12-20T16:37:51Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "luxora-audio-international-lux-vocal-preamp",
+    "name": "LUX Vocal Preamp",
+    "vendor": "Luxora Audio International",
+    "official_url": "https://luxora-audio.com",
+    "source_page": "https://www.luxora-audio.com/",
+    "checked_at": "2026-12-20T16:37:51Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "maciel-audio-maciel-audio-vxbx",
+    "name": "Maciel Audio - VxBx",
+    "vendor": "Maciel Audio",
+    "official_url": "https://audioloom.com",
+    "source_page": "https://www.audioloom.com/",
+    "checked_at": "2026-12-20T16:34:42Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "majordecibel-mdb-spatializer",
+    "name": "mdb_spatializer",
+    "vendor": "MajorDecibel",
+    "official_url": "https://store.majordecibel.com",
+    "source_page": "https://store.majordecibel.com/",
+    "checked_at": "2026-12-20T16:39:23Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "maniac-audio-dark2am",
+    "name": "Dark2Am",
+    "vendor": "Maniac Audio",
+    "official_url": "https://maniacaudiovst.com",
+    "source_page": "https://maniacaudiovst.com/",
+    "checked_at": "2026-12-20T16:37:56Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "metric-halo-mbphillydi",
+    "name": "MBPhillyDI",
+    "vendor": "Metric Halo",
+    "official_url": "https://mhsecure.com",
+    "source_page": "https://mhsecure.com/",
+    "checked_at": "2026-12-20T16:37:59Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "minimal-hybrid-filter",
+    "name": "Hybrid Filter",
+    "vendor": "Minimal",
+    "official_url": "https://minimal.audio",
+    "source_page": "https://www.minimal.audio/",
+    "checked_at": "2026-12-20T16:38:02Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "mntra-borealis-le",
+    "name": "BOREALIS-LE",
+    "vendor": "MNTRA",
+    "official_url": "https://mntra.io",
+    "source_page": "https://shop.mntra.io/",
+    "checked_at": "2026-12-20T16:38:06Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "mntra-fltrs-le",
+    "name": "FLTRS-LE",
+    "vendor": "MNTRA",
+    "official_url": "https://shop.mntra.io",
+    "source_page": "https://shop.mntra.io/",
+    "checked_at": "2026-12-20T16:38:56Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "moonwave-aether",
+    "name": "Aether",
+    "vendor": "Moonwave",
+    "official_url": "https://moonwavefx.com",
+    "source_page": "https://moonwavefx.com/",
+    "checked_at": "2026-12-20T16:38:13Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "moonwave-aries-energy-enhancer",
+    "name": "Aries - Energy Enhancer",
+    "vendor": "Moonwave",
+    "official_url": "https://moonwavefx.com",
+    "source_page": "https://moonwavefx.com/",
+    "checked_at": "2026-12-20T16:38:13Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "moonwave-fx-aperture",
+    "name": "Aperture",
+    "vendor": "Moonwave FX",
+    "official_url": "https://moonwavefx.com",
+    "source_page": "https://moonwavefx.com/",
+    "checked_at": "2026-12-20T16:38:13Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "moonwave-illume",
+    "name": "Illume",
+    "vendor": "Moonwave",
+    "official_url": "https://moonwavefx.com",
+    "source_page": "https://moonwavefx.com/",
+    "checked_at": "2026-12-20T16:38:13Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "noiseash-audio-action-tremolo-x64",
+    "name": "Action Tremolo x64",
+    "vendor": "NoiseAsh Audio",
+    "official_url": "https://noiseash.com",
+    "source_page": "https://noiseash.com/",
+    "checked_at": "2026-12-20T16:38:18Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "noiseash-audio-action-tremolo-x86",
+    "name": "Action Tremolo x86",
+    "vendor": "NoiseAsh Audio",
+    "official_url": "https://noiseash.com",
+    "source_page": "https://noiseash.com/",
+    "checked_at": "2026-12-20T16:38:18Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "noiseash-audio-backs-eq",
+    "name": "Backs EQ",
+    "vendor": "NoiseAsh Audio",
+    "official_url": "https://noiseash.com",
+    "source_page": "https://noiseash.com/",
+    "checked_at": "2026-12-20T16:38:18Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "noiseash-audio-heater",
+    "name": "Heater",
+    "vendor": "NoiseAsh Audio",
+    "official_url": "https://noiseash.com",
+    "source_page": "https://noiseash.com/",
+    "checked_at": "2026-12-20T16:38:18Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "noshigesound-enhancer-vintage-73",
+    "name": "ENHANCER VINTAGE-73",
+    "vendor": "noshigeSound",
+    "official_url": "https://noshigesound.com",
+    "source_page": "https://noshigesound.com/",
+    "checked_at": "2026-12-20T16:38:21Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "phantom-sounds-56k",
+    "name": "56k",
+    "vendor": "Phantom Sounds",
+    "official_url": "https://phantom-sounds.com",
+    "source_page": "https://phantom-sounds.com/",
+    "checked_at": "2026-12-20T16:38:26Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "phantom-sounds-intermod",
+    "name": "Intermod",
+    "vendor": "Phantom Sounds",
+    "official_url": "https://phantom-sounds.com",
+    "source_page": "https://phantom-sounds.com/",
+    "checked_at": "2026-12-20T16:38:26Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "plugin-boutique-drivemod",
+    "name": "DriveMod",
+    "vendor": "Plugin Boutique",
+    "official_url": "https://pluginboutique.com",
+    "source_page": "https://www.pluginboutique.com/",
+    "checked_at": "2026-12-20T16:38:31Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "plugins-that-knock-knock-clipper",
+    "name": "KNOCK Clipper",
+    "vendor": "Plugins That Knock",
+    "official_url": "https://knockaudio.com",
+    "source_page": "https://knockaudio.com/",
+    "checked_at": "2026-12-20T16:37:28Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "red-sounds-deform2-x64",
+    "name": "deFORM2 x64",
+    "vendor": "Red Sounds",
+    "official_url": "https://redsounds.eu",
+    "source_page": "https://redsounds.eu/",
+    "checked_at": "2026-12-20T16:38:39Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "replicataudio-dolos",
+    "name": "Dolos",
+    "vendor": "ReplicatAudio",
+    "official_url": "https://replicataudio.com",
+    "source_page": "https://replicataudio.com/",
+    "checked_at": "2026-12-20T16:38:44Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "riverflux-audio-bit-layer",
+    "name": "BIT LAYER",
+    "vendor": "RiverFlux Audio",
+    "official_url": "https://riverfluxaudio.com",
+    "source_page": "https://riverfluxaudio.com/",
+    "checked_at": "2026-12-20T16:38:46Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "s-audio-aelapse",
+    "name": "Aelapse",
+    "vendor": "S-audio",
+    "official_url": "https://github.com",
+    "source_page": "https://github.com/",
+    "checked_at": "2026-12-20T16:36:48Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "saint-mike-dsp-ceiling-fan",
+    "name": "Ceiling Fan",
+    "vendor": "Saint Mike DSP",
+    "official_url": "https://saintmikedsp.com",
+    "source_page": "https://saintmikedsp.com/",
+    "checked_at": "2026-12-20T16:38:49Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "schulz-audio-juni-1984-chorus",
+    "name": "JUNI 1984 CHORUS",
+    "vendor": "Schulz Audio",
+    "official_url": "https://schulz.audio",
+    "source_page": "https://schulz.audio/products/",
+    "checked_at": "2026-12-20T16:38:51Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "shadaloo-audio-dsp-h",
+    "name": "H",
+    "vendor": "Shadaloo Audio DSP",
+    "official_url": "https://shadalooaudiodsp.gumroad.com",
+    "source_page": "https://shadalooaudiodsp.gumroad.com",
+    "checked_at": "2026-12-20T16:38:54Z",
+    "confidence": "fetch_failed"
+  },
+  {
+    "plugin": "slate-digital-fresh-air",
+    "name": "Fresh Air",
+    "vendor": "Slate Digital",
+    "official_url": "https://slatedigital.com",
+    "source_page": "https://slatedigital.com/",
+    "checked_at": "2026-12-20T16:38:59Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "slate-digital-heatwave",
+    "name": "Heatwave",
+    "vendor": "Slate Digital",
+    "official_url": "https://slatedigital.com",
+    "source_page": "https://slatedigital.com/",
+    "checked_at": "2026-12-20T16:38:59Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "soft-loop-audio-harmonic-echo",
+    "name": "Harmonic Echo",
+    "vendor": "Soft Loop Audio",
+    "official_url": "https://softloopaudio.gumroad.com",
+    "source_page": "https://softloopaudio.gumroad.com/",
+    "checked_at": "2026-12-20T16:39:02Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "sonic-academy-ju-60",
+    "name": "JU-60",
+    "vendor": "Sonic Academy",
+    "official_url": "https://sonicacademy.com",
+    "source_page": "https://sonicacademy.com",
+    "checked_at": "2026-12-20T16:39:05Z",
+    "confidence": "fetch_failed"
+  },
+  {
+    "plugin": "sonimus-delayson",
+    "name": "DelaySon",
+    "vendor": "Sonimus",
+    "official_url": "https://sonimus.com",
+    "source_page": "https://sonimus.com/",
+    "checked_at": "2026-12-20T16:39:07Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "soundtoys-devilloc",
+    "name": "DevilLoc",
+    "vendor": "Soundtoys",
+    "official_url": "https://soundtoys.com",
+    "source_page": "https://www.soundtoys.com/",
+    "checked_at": "2026-12-20T16:39:12Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "soundtoys-echoboyjr",
+    "name": "EchoBoyJr",
+    "vendor": "Soundtoys",
+    "official_url": "https://soundtoys.com",
+    "source_page": "https://www.soundtoys.com/",
+    "checked_at": "2026-12-20T16:39:12Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "soundtoys-littlemicroshift",
+    "name": "LittleMicroShift",
+    "vendor": "Soundtoys",
+    "official_url": "https://soundtoys.com",
+    "source_page": "https://www.soundtoys.com/",
+    "checked_at": "2026-12-20T16:39:12Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "soundtoys-littleplate",
+    "name": "LittlePlate",
+    "vendor": "Soundtoys",
+    "official_url": "https://soundtoys.com",
+    "source_page": "https://www.soundtoys.com/",
+    "checked_at": "2026-12-20T16:39:12Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "soundtoys-littleprimaltap",
+    "name": "LittlePrimalTap",
+    "vendor": "Soundtoys",
+    "official_url": "https://soundtoys.com",
+    "source_page": "https://www.soundtoys.com/",
+    "checked_at": "2026-12-20T16:39:12Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "soundtoys-littleradiator",
+    "name": "LittleRadiator",
+    "vendor": "Soundtoys",
+    "official_url": "https://soundtoys.com",
+    "source_page": "https://www.soundtoys.com/",
+    "checked_at": "2026-12-20T16:39:12Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "stagecraft-software-compressor",
+    "name": "Compressor",
+    "vendor": "Stagecraft Software",
+    "official_url": "https://stagecraftsoftware.com",
+    "source_page": "https://www.stagecraftsoftware.com/",
+    "checked_at": "2026-12-20T16:39:19Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "stagecraft-software-glitch-machine",
+    "name": "Glitch Machine",
+    "vendor": "Stagecraft Software",
+    "official_url": "https://stagecraftsoftware.com",
+    "source_page": "https://www.stagecraftsoftware.com/",
+    "checked_at": "2026-12-20T16:39:19Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "streaky-body-builder",
+    "name": "Body Builder",
+    "vendor": "Streaky",
+    "official_url": "https://streakyaudio.com",
+    "source_page": "https://streakyaudio.com/",
+    "checked_at": "2026-12-20T16:39:32Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "tone-empire-edynpre",
+    "name": "EDYNpre",
+    "vendor": "Tone Empire",
+    "official_url": "https://tone-empire.com",
+    "source_page": "https://tone-empire.com/",
+    "checked_at": "2026-12-20T16:39:34Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "tone-empire-lam16",
+    "name": "LAM16",
+    "vendor": "Tone Empire",
+    "official_url": "https://tone-empire.com",
+    "source_page": "https://tone-empire.com/",
+    "checked_at": "2026-12-20T16:39:34Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "tritik-krush",
+    "name": "Krush",
+    "vendor": "Tritik",
+    "official_url": "https://tritik.com",
+    "source_page": "https://www.tritik.com/",
+    "checked_at": "2026-12-20T16:39:37Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "turnt-plugins-holding-hands",
+    "name": "Holding Hands",
+    "vendor": "Turnt Plugins",
+    "official_url": "https://turntplugins.com",
+    "source_page": "https://www.turntplugins.com/",
+    "checked_at": "2026-12-20T16:39:45Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "ujam-fin-micro",
+    "name": "FIN-MICRO",
+    "vendor": "UJAM",
+    "official_url": "https://ujam.com",
+    "source_page": "https://www.ujam.com/",
+    "checked_at": "2026-12-20T16:39:51Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "ujam-fin-retro",
+    "name": "FIN-RETRO",
+    "vendor": "UJAM",
+    "official_url": "https://ujam.com",
+    "source_page": "https://www.ujam.com/",
+    "checked_at": "2026-12-20T16:39:51Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "unfiltered-audio-battlefx",
+    "name": "BattleFX",
+    "vendor": "Unfiltered Audio",
+    "official_url": "https://unfilteredaudio.com",
+    "source_page": "https://www.unfilteredaudio.com/",
+    "checked_at": "2026-12-20T16:39:56Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "variety-of-sound-ferrictdsmkiii-64",
+    "name": "FerricTDSmkIII (64)",
+    "vendor": "Variety Of Sound",
+    "official_url": "https://varietyofsound.wordpress.com",
+    "source_page": "https://varietyofsound.wordpress.com/",
+    "checked_at": "2026-12-20T16:40:06Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "vitric-audio-colonnade-delay",
+    "name": "Colonnade Delay",
+    "vendor": "Vitric Audio",
+    "official_url": "https://vitricaudio.com",
+    "source_page": "https://vitricaudio.com/",
+    "checked_at": "2026-12-20T16:40:09Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "voiddsp-echo1",
+    "name": "Echo1",
+    "vendor": "voidDSP",
+    "official_url": "https://voiddsp.com",
+    "source_page": "https://www.voiddsp.com/",
+    "checked_at": "2026-12-20T16:40:11Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "vztec-malibu",
+    "name": "Malibu",
+    "vendor": "VZtec",
+    "official_url": "https://en.vztecfx.com",
+    "source_page": "https://en.vztecfx.com/",
+    "checked_at": "2026-12-20T16:36:05Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "w-a-production-chromabox",
+    "name": "ChromaBox",
+    "vendor": "W.A. Production",
+    "official_url": "https://waproduction.com",
+    "source_page": "https://www.waproduction.com/",
+    "checked_at": "2026-12-20T16:40:15Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "w-a-production-combustor",
+    "name": "Combustor",
+    "vendor": "W.A. Production",
+    "official_url": "https://waproduction.com",
+    "source_page": "https://www.waproduction.com/",
+    "checked_at": "2026-12-20T16:40:15Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "w-a-production-fundamentalbass",
+    "name": "FundamentalBass",
+    "vendor": "W.A.Production",
+    "official_url": "https://waproduction.com",
+    "source_page": "https://www.waproduction.com/",
+    "checked_at": "2026-12-20T16:40:15Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "w-a-production-heat2",
+    "name": "Heat2",
+    "vendor": "W.A. Production",
+    "official_url": "https://waproduction.com",
+    "source_page": "https://www.waproduction.com/",
+    "checked_at": "2026-12-20T16:40:15Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "w-a-production-imprint",
+    "name": "Imprint",
+    "vendor": "W.A.Production",
+    "official_url": "https://waproduction.com",
+    "source_page": "https://www.waproduction.com/",
+    "checked_at": "2026-12-20T16:40:15Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "w-a-production-w-a-production-bvker-djfx",
+    "name": "DJFX",
+    "vendor": "W.A. Production（原始清单写\"厂商待确认\"，官网产品页标注为 W. A. Production 与 BVKER 合作产品）",
+    "official_url": "https://waproduction.com",
+    "source_page": "https://www.waproduction.com/",
+    "checked_at": "2026-12-20T16:40:15Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "wave-alchemy-magic7",
+    "name": "Magic7",
+    "vendor": "Wave Alchemy",
+    "official_url": "https://wavealchemy.co.uk",
+    "source_page": "https://www.wavealchemy.co.uk/",
+    "checked_at": "2026-12-20T16:40:19Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "yum-audio-crispy-clip-light",
+    "name": "Crispy Clip Light",
+    "vendor": "Yum Audio",
+    "official_url": "https://yum-audio.com",
+    "source_page": "https://yum-audio.com/",
+    "checked_at": "2026-12-20T16:40:27Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "yum-audio-grater-light",
+    "name": "Grater Light",
+    "vendor": "Yum Audio",
+    "official_url": "https://yum-audio.com",
+    "source_page": "https://yum-audio.com/",
+    "checked_at": "2026-12-20T16:40:27Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "yum-audio-lofi-flux-light",
+    "name": "LoFi - Flux Light",
+    "vendor": "Yum Audio",
+    "official_url": "https://yum-audio.com",
+    "source_page": "https://yum-audio.com/",
+    "checked_at": "2026-12-20T16:40:27Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "yum-audio-lofi-pitch-dropout",
+    "name": "LoFi - Pitch Dropout",
+    "vendor": "Yum Audio",
+    "official_url": "https://yum-audio.com",
+    "source_page": "https://yum-audio.com/",
+    "checked_at": "2026-12-20T16:40:27Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "zak-sound-atmospheres",
+    "name": "Atmospheres",
+    "vendor": "ZAK Sound",
+    "official_url": "https://zaksound.com",
+    "source_page": "https://zaksound.com/",
+    "checked_at": "2026-12-20T16:40:32Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "zak-sound-atmospheres-2",
+    "name": "Atmospheres 2",
+    "vendor": "ZAK Sound",
+    "official_url": "https://zaksound.com",
+    "source_page": "https://zaksound.com/",
+    "checked_at": "2026-12-20T16:40:32Z",
+    "confidence": "high"
+  },
+  {
+    "plugin": "zak-sound-echowaves",
+    "name": "Echowaves",
+    "vendor": "ZAK Sound",
+    "official_url": "https://zaksound.com",
+    "source_page": "https://zaksound.com/",
+    "checked_at": "2026-12-20T16:40:32Z",
+    "confidence": "high"
+  }
+]

@@ -1,0 +1,112 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "hermes/plugins_kb/plugin.schema.json",
+  "title": "hermes plugins knowledge base (Plugin / Chain / QuarantineRecord)",
+  "x-hermes-schema-version": "v1",
+  "x-hermes-owner": "DES-04 / services/plugins_kb/contracts",
+  "x-hermes-enums": {
+    "top_category": ["effect", "instrument", "effect_midi_utility", "other"],
+    "category": ["eq", "comp", "reverb", "delay", "modulation", "saturation", "pitch", "filter", "multi_fx", "synth", "sampler", "utility", "meter", "midi", "other"],
+    "platforms": ["win", "mac", "linux"],
+    "formats": ["VST2", "VST3", "AU", "AAX", "CLAP"],
+    "license_status": ["free", "trial", "commercial", "subscription", "bundle", "discontinued", "unknown"],
+    "source_type": ["manual", "official", "vendor", "community"],
+    "status": ["active", "discontinued", "renamed", "unknown"],
+    "quality_flags": ["missing_url", "ambiguous_vendor", "duplicate_name", "needs_review", "stale", "missing_license"],
+    "review_state": ["pending", "verified", "stale", "quarantined"],
+    "quarantine_reasons": [
+      "missing_required_field", "invalid_url", "enum_out_of_range", "duplicate_conflict",
+      "ambiguous_vendor", "name_vendor_mismatch", "evidence_too_long", "no_usable_url_top200"
+    ],
+    "chain_use_case": ["vocal", "drums", "bass", "guitar", "keys", "master", "mixbus", "fx", "other"]
+  },
+  "x-hermes-source-mapping": {
+    "source_csv": "D:/Hermes/work/plugin_chains/plugins_optimized-verified.csv（表头：序号,插件名称,厂商,顶层分类,体系一_工作流应用,体系二_声学功能类别,细分特性(原二级),具体功能(原三级),评价与使用建议,官网定位,当前friendly_name,状态,db_id,备注；当前 664 条数据行）",
+    "插件名称": "name", "厂商": "vendor", "顶层分类": "top_category（效果器→effect / 音源→instrument / 效果器(MIDI辅助)→effect_midi_utility）",
+    "体系二_声学功能类别": "category（经枚举映射表，如 混响→reverb / 压缩→comp / 饱和染色→saturation；未命中→other）",
+    "细分特性(原二级)": "product_line（可空）", "具体功能(原三级)": "tags[0..n]（去掉星级前缀 ★ 与分类前缀）",
+    "官网定位": "evidence_note（截断 ≤200 字）", "备注": "evidence_note 的补齐来源（含“官网 xxx.com”时填 official_url）",
+    "状态": "status（已更新→active；已清退/已删除→discontinued；其余→unknown）",
+    "序号": "legacy_ref（* 前缀表示星级，不进入 plugin_id）", "db_id": "legacy_db_id（可空）"
+  },
+  "$defs": {
+    "Plugin": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["plugin_id", "name", "vendor", "top_category", "category", "license_status", "source_type", "status", "review_state", "quality_flags", "dataset_version"],
+      "properties": {
+        "plugin_id": {"type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$", "description": "稳定 ID：slug(vendor)-slug(name)（小写、非字母数字→-、去重名补 -2/-3）；一经生成不再改变"},
+        "name": {"type": "string", "minLength": 1, "maxLength": 120},
+        "vendor": {"type": "string", "minLength": 1, "maxLength": 80},
+        "product_line": {"type": ["string", "null"], "maxLength": 80},
+        "top_category": {"enum": ["effect", "instrument", "effect_midi_utility", "other"]},
+        "category": {"enum": ["eq", "comp", "reverb", "delay", "modulation", "saturation", "pitch", "filter", "multi_fx", "synth", "sampler", "utility", "meter", "midi", "other"]},
+        "tags": {"type": "array", "items": {"type": "string", "maxLength": 24}, "maxItems": 8, "default": []},
+        "platforms": {"type": "array", "items": {"enum": ["win", "mac", "linux"]}, "uniqueItems": true, "default": []},
+        "formats": {"type": "array", "items": {"enum": ["VST2", "VST3", "AU", "AAX", "CLAP"]}, "uniqueItems": true, "default": []},
+        "license_status": {"enum": ["free", "trial", "commercial", "subscription", "bundle", "discontinued", "unknown"]},
+        "official_url": {"type": ["string", "null"], "format": "uri", "pattern": "^https?://"},
+        "source_url": {"type": ["string", "null"], "format": "uri", "pattern": "^https?://"},
+        "source_type": {"enum": ["manual", "official", "vendor", "community"]},
+        "evidence_note": {"type": ["string", "null"], "maxLength": 200, "description": "官方原文短摘录/核对说明（不整篇复制）"},
+        "price_note": {"type": ["string", "null"], "maxLength": 80, "description": "文本/区间/“见官网”；不声称实时价格"},
+        "price_checked_at": {"type": ["string", "null"], "format": "date"},
+        "status": {"enum": ["active", "discontinued", "renamed", "unknown"]},
+        "last_verified_at": {"type": ["string", "null"], "format": "date"},
+        "review_state": {"enum": ["pending", "verified", "stale", "quarantined"]},
+        "quality_flags": {"type": "array", "items": {"enum": ["missing_url", "ambiguous_vendor", "duplicate_name", "needs_review", "stale", "missing_license"]}, "uniqueItems": true},
+        "dataset_version": {"type": "string", "pattern": "^\\d{4}\\.\\d{2}\\.\\d+$"},
+        "legacy_ref": {"type": ["string", "null"]},
+        "legacy_db_id": {"type": ["string", "null"]}
+      },
+      "allOf": [
+        {"anyOf": [{"required": ["official_url"], "properties": {"official_url": {"type": "string"}}}, {"required": ["source_url"], "properties": {"source_url": {"type": "string"}}}]}
+      ]
+    },
+    "Step": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["order", "plugin_category"],
+      "properties": {
+        "order": {"type": "integer", "minimum": 1},
+        "plugin_category": {"type": "string", "maxLength": 40},
+        "plugin_ref": {"type": ["string", "null"], "description": "关联 plugin_id；未匹配为 null 并要求在 chain.plugin_refs 里标 null（需复核）"},
+        "parameter_note": {"type": ["string", "null"], "maxLength": 160}
+      }
+    },
+    "Chain": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["chain_id", "name", "use_case", "steps", "plugin_refs", "source_type", "last_verified_at"],
+      "properties": {
+        "chain_id": {"type": "string", "pattern": "^chain-[a-z0-9-]+$"},
+        "name": {"type": "string", "minLength": 1, "maxLength": 80},
+        "use_case": {"enum": ["vocal", "drums", "bass", "guitar", "keys", "master", "mixbus", "fx", "other"]},
+        "steps": {"type": "array", "minItems": 1, "maxItems": 12, "items": {"$ref": "#/$defs/Step"}},
+        "plugin_refs": {"type": "array", "items": {"type": ["string", "null"]}, "description": "与 steps 对位；null 表示未匹配到 plugin_id（需复核）"},
+        "source_url": {"type": ["string", "null"], "format": "uri"},
+        "source_type": {"enum": ["manual", "official", "vendor", "community"]},
+        "notes": {"type": ["string", "null"], "maxLength": 400},
+        "last_verified_at": {"type": ["string", "null"], "format": "date"}
+      }
+    },
+    "QuarantineRecord": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["reason", "source_row", "raw", "detected_at"],
+      "properties": {
+        "reason": {"enum": ["missing_required_field", "invalid_url", "enum_out_of_range", "duplicate_conflict", "ambiguous_vendor", "name_vendor_mismatch", "evidence_too_long", "no_usable_url_top200"]},
+        "source_row": {"type": "integer", "minimum": 1, "description": "原 CSV 行号（含表头行=1）"},
+        "raw": {"type": "object", "description": "原始行（列名→值），用于人工复核"},
+        "detail": {"type": ["string", "null"], "maxLength": 200},
+        "detected_at": {"type": "string", "format": "date-time"}
+      }
+    }
+  },
+  "x-hermes-manifest": {
+    "required": ["dataset_version", "generated_at", "schema_version", "counts", "input_hashes", "outputs"],
+    "counts_keys": ["plugins_total", "top200", "verified", "stale", "pending", "quarantined"],
+    "input_hashes": "每个输入文件的 sha256（CSV / verified_batch_*.json / chains_final.json）",
+    "outputs": "输出文件 → sha256；同输入两次构建 outputs 必须完全相同（generated_at 除外）"
+  }
+}

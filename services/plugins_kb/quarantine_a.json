@@ -1,0 +1,61 @@
+{
+ "batch": "a",
+ "total": 5,
+ "items": [
+  {
+   "queue_no": 14,
+   "plugin_id": "angelicvibes-blxck-magic",
+   "name": "Blxck Magic",
+   "vendor": "AngelicVibes",
+   "official_url": "https://angelicvibes.com",
+   "reason": "blocked_403",
+   "detail": "HTTP 403（可能需要登录/反爬）",
+   "http_status": null,
+   "final_url": null
+  },
+  {
+   "queue_no": 16,
+   "plugin_id": "artists-in-dsp-amorph-fx",
+   "name": "Amorph_FX",
+   "vendor": "Artists_In_DSP",
+   "official_url": "https://artistsindsp.com",
+   "reason": "http_520",
+   "detail": "HTTP 520",
+   "http_status": null,
+   "final_url": null
+  },
+  {
+   "queue_no": 36,
+   "plugin_id": "boz-digital-labs-bark-of-dog-3",
+   "name": "Bark of Dog 3",
+   "vendor": "Boz Digital Labs",
+   "official_url": "https://bozdigitallabs.com",
+   "reason": "blocked_403",
+   "detail": "HTTP 403（可能需要登录/反爬）",
+   "http_status": null,
+   "final_url": null
+  },
+  {
+   "queue_no": 37,
+   "plugin_id": "caelum-audio-dynabunny",
+   "name": "DynaBunny",
+   "vendor": "Caelum Audio",
+   "official_url": "https://caelumaudio.com",
+   "reason": "content_mismatch",
+   "detail": "title/desc 缺失或页面不含厂商/产品词（vendor_match=True, name_match=False）",
+   "http_status": 200,
+   "final_url": "https://caelumaudio.com"
+  },
+  {
+   "queue_no": 38,
+   "plugin_id": "caelum-audio-flux-mini-2",
+   "name": "Flux Mini 2",
+   "vendor": "Caelum Audio",
+   "official_url": "https://caelumaudio.com",
+   "reason": "content_mismatch",
+   "detail": "title/desc 缺失或页面不含厂商/产品词（vendor_match=True, name_match=False）",
+   "http_status": 200,
+   "final_url": "https://caelumaudio.com"
+  }
+ ]
+}
